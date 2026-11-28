@@ -201,12 +201,10 @@ body {
     color: #B77A18;
 }
 
-/* Products Section */
 .products-section {
     margin-top: 35px;
 }
 
-/* Products Header */
 .products-header {
     display: flex;
     justify-content: space-between;
@@ -226,7 +224,6 @@ body {
     margin-top: 5px;
 }
 
-/* Add Product Button */
 .add-product-btn {
     background-color: #9B78E8;
     color: #FFFFFF;
@@ -241,7 +238,6 @@ body {
     background-color: #7955C5;
 }
 
-/* Categories */
 .product-categories {
     display: flex;
     gap: 10px;
@@ -289,12 +285,21 @@ body {
 }
 
 .product-image {
-    height: 180px;
+    height: 200px;
+    width: 100%;
     background-color: #F0EAF8;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 65px;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .product-info {
