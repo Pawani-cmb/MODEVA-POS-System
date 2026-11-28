@@ -200,3 +200,122 @@ body {
     background-color: #FFF2D8;
     color: #B77A18;
 }
+
+/* Products Section */
+.products-section {
+    margin-top: 35px;
+}
+
+/* Products Header */
+.products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.products-header h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2B2340;
+}
+
+.products-header p {
+    color: #8B819D;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Add Product Button */
+.add-product-btn {
+    background-color: #9B78E8;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-product-btn:hover {
+    background-color: #7955C5;
+}
+
+/* Categories */
+.product-categories {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.category-btn {
+    background-color: #FFFFFF;
+    border: 1px solid #E5D9F5;
+    color: #6D4BA8;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-btn:hover {
+    background-color: #E9DDFB;
+}
+
+.category-btn.active {
+    background-color: #9B78E8;
+    color: #FFFFFF;
+    border-color: #9B78E8;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EDE7F5;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(43, 35, 64, 0.08);
+}
+
+.product-image {
+    height: 180px;
+    background-color: #F0EAF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    color: #2B2340;
+    margin-bottom: 8px;
+}
+
+.product-info p {
+    font-size: 13px;
+    color: #8B819D;
+    margin-bottom: 12px;
+}
+
+.product-info h4 {
+    color: #7955C5;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
